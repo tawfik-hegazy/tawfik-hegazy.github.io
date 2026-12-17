@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tawfik Hegazy | Computer Science student</title>
+<meta name="description" content="Computer Science student in Cairo building software, data projects and hardware. Looking for an internship.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=12">
+<script src="script.js?v=6" defer></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script src="skills3d.js?v=11" defer></script>
+</head>
+<body>
+<div id="intro" aria-hidden="true">
+  <p class="icons"><span>&lt;/&gt;</span><span>#</span><span>@</span></p>
+  <p class="welcome">Welcome to my<br>portfolio</p>
+</div>
+
+<nav aria-label="Sections">
+  <a class="brand" href="#top">tawfik.dev</a>
+  <div>
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<header id="top" class="hero wrap">
+  <div class="intro-text">
+    <p class="open">Open to internships</p>
+    <h1>Computer Science <span>Student</span></h1>
+    <p class="typing">I build <span id="typed">web apps</span></p>
+    <p class="lead">Third year in Computer Science in Cairo. I build across software, data and AI, security and hardware.</p>
+    <p class="row">
+      <a class="btn solid" href="Tawfik_Hegazy_CV.pdf" download>Download CV</a>
+      <a class="btn" href="#portfolio">See my work</a>
+    </p>
+  </div>
+  <div class="lanyard">
+    <div class="swing" id="swing">
+      <div class="strap" aria-hidden="true"><span>ID CARD</span></div>
+      <div class="badge">
+        <img src="assets/card.jpg" width="640" height="800" alt="Tawfik Hegazy" draggable="false">
+        <p>Tawfik Hegazy</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="wrap about">
+  <div>
+    <h2>Tawfik Hegazy</h2>
+    <p>Computer Science student at Egyptian Chinese University, graduating June 2028. I’m looking for an internship in software, data and AI, cybersecurity or embedded systems.</p>
+    <p>Outside class I teach C++ and algorithms to more than 20 students, mentor for ICPC and compete in robotics.</p>
+    <ul class="stats">
+      <li><b>8</b> projects</li>
+      <li><b>2.83M</b> network flows analysed</li>
+      <li><b>1st</b> Global Robotics Challenge, Riyadh</li>
+    </ul>
+  </div>
+  <img class="round" src="assets/face.jpg" width="600" height="600" alt="" loading="lazy">
+</section>
+
+<section id="skills" class="skills">
+  <h2>SKILLS</h2>
+  <p class="hint">(hint: tap or press a key)</p>
+  <div class="stage" id="stage">
+    <div class="say" aria-live="polite">
+      <h3 id="skill-name">Pick a key</h3>
+      <p id="skill-line">Twenty things I’ve used in class, training and projects.</p>
+    </div>
+  </div>
+  <div class="keylist wrap" id="keylist" role="group" aria-label="Skills"></div>
+</section>
+
+<section id="portfolio" class="wrap">
+  <h2>Portfolio showcase</h2>
+  <p class="under">Projects, certificates and experience.</p>
+  <div class="tabs" role="tablist" aria-label="Portfolio">
+    <button type="button" role="tab" id="tab-projects" aria-controls="projects" aria-selected="true">Projects</button>
+    <button type="button" role="tab" id="tab-certs" aria-controls="certs" aria-selected="false">Certificates</button>
+    <button type="button" role="tab" id="tab-work" aria-controls="work" aria-selected="false">Experience</button>
+  </div>
+
+  <div id="projects" class="grid" role="tabpanel" aria-labelledby="tab-projects">
+    <article><h3>Network intrusion detection</h3><p>Attack detection on 2.83 million network flows with Apache Spark.</p>
+      <details><summary class="btn">Details</summary><p>Team of 6, four classifiers compared. Random Forest reached ROC AUC 0.9989, 95.8% attack recall and a 0.16% false-positive rate.</p></details></article>
+    <article><h3>SecOps Hub</h3><p>Vulnerability and incident tracking platform.</p>
+      <details><summary class="btn">Details</summary><p>Team of 10. I co-authored its IEEE 830 requirements specification.</p></details></article>
+    <article><h3>Qflip</h3><p>QR ordering and payment for restaurants.</p>
+      <details><summary class="btn">Details</summary><p>Built with 1 teammate using AI-assisted development; we defined the requirements, architecture and interface. Angular, Node.js, MongoDB. Payments run in test mode.</p></details></article>
+    <article><h3>AstroVitals</h3><p>Offline astronaut health prototype with a wrist wearable.</p>
+      <details><summary class="btn">Details</summary><p>NASA Space Apps 2026, team of 5. An ESP32 wearable streams to a dashboard, and an assistant cites NASA and CSA documents.</p></details></article>
+    <article><h3>RC racing car</h3><p>First place at the Global Robotics Challenge finals.</p>
+      <details><summary class="btn">Details</summary><p>Team of 8. I selected the components and designed the electrical system.</p></details></article>
+    <article><h3>Telecom churn prediction</h3><p>Which customers are likely to leave.</p>
+      <details><summary class="btn">Details</summary><p>Four classifiers on 3,333 accounts; the best reached 97.60% accuracy and 91.01% F1.</p></details></article>
+    <article><h3>Ethernet gateway</h3><p>Moves messages from UDP to TCP.</p>
+      <details><summary class="btn">Details</summary><p>An Arduino captures custom UDP datagrams and a Python server translates and forwards them.</p></details></article>
+    <article><h3>Battle bot and Robo Dog</h3><p>Two Arduino robots, one a tournament winner.</p>
+      <details><summary class="btn">Details</summary><p>The battle bot won first place among 10+ teams at the ECU Innovation Club. Robo Dog is a 12-servo quadruped with OLED faces.</p></details></article>
+  </div>
+
+  <div id="certs" class="grid" role="tabpanel" aria-labelledby="tab-certs" hidden>
+    <article><h3>Data Analysis Using AI</h3><p>Orange Digital Center Egypt, 2026. 30 hours, 95% grade.</p></article>
+    <article><h3>IT training certificate</h3><p>Petrojet, 2026. 44 hours: networking, firewalls, SAP.</p></article>
+    <article><h3>MEAN stack program</h3><p>National Telecommunication Institute, 2025 to 2026. 90 hours.</p></article>
+    <article><h3>1st place, robotics</h3><p>Global Robotics Challenge finals, Riyadh, December 2025.</p></article>
+    <article><h3>2nd place, robotics</h3><p>GRC Egypt, Cairo, May 2025.</p></article>
+    <article><h3>Excellence and Creativity Award</h3><p>EVs Electrify! Egypt, December 2025.</p></article>
+    <article><h3>Galactic Problem Solver</h3><p>NASA Space Apps participation certificate, 2026.</p></article>
+  </div>
+
+  <div id="work" class="grid" role="tabpanel" aria-labelledby="tab-work" hidden>
+    <article><h3>Programming Instructor and CS Tutor</h3><p>Independent and Educational Center, Dec 2025 to present. C++, OOP, algorithms and Arduino.</p></article>
+    <article><h3>Data Analysis Using AI Trainee</h3><p>Orange Digital Center Egypt, Aug to Sep 2026. Raised minority-class recall on a churn model from 52% to 80%.</p></article>
+    <article><h3>IT Trainee</h3><p>Petrojet, Aug 2026. Networking, firewalls, SAP and help desk operations.</p></article>
+    <article><h3>Web Development Intern</h3><p>National Telecommunication Institute, Dec 2025 to May 2026. Two MEAN apps with JWT and role-based access.</p></article>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Contact me</h2>
+  <form id="form">
+    <label>Your name <input name="name" autocomplete="name" required></label>
+    <label>Message <textarea name="message" rows="5" required></textarea></label>
+    <button class="btn solid" type="submit">Write the email</button>
+    <p class="note">This opens your email app with the message filled in.</p>
+  </form>
+  <p class="mail">tawfikhegazy.dev@gmail.com</p>
+  <p class="row">
+    <button class="btn" type="button" id="copy">Copy email</button>
+    <a class="btn" href="https://www.linkedin.com/in/tawfik-hegazy-23229b283">LinkedIn</a>
+    <a class="btn" href="https://github.com/tawfik-hegazy">GitHub</a>
+    <a class="btn" href="https://codeforces.com/profile/Tawfik_Hegazy0_0">Codeforces</a>
+  </p>
+</section>
+</main>
+</body>
+</html>
