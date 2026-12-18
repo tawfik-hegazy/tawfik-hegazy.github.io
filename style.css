@@ -103,7 +103,7 @@ input, textarea { font: inherit; color: var(--text); background: var(--bg); bord
   .strap span { display: none; }
   .badge { width: 12rem; }
   .about { grid-template-columns: minmax(0, 1fr); }
-  .stats { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
   .say { rotate: none; top: .75rem; left: 1rem; right: 1rem; max-width: none; text-align: center; }
   .say h3 { font-size: 2rem; }
   .say p { font-size: 1rem; max-width: 19rem; margin-inline: auto; }
