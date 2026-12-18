@@ -21,7 +21,7 @@ const skills = [
   ['Linux', 'linux', 'Lx', '#1c1e24', 'The terminal is home.'],
   ['Wireshark', 'wireshark', 'WS', '#1679c9', 'Every packet tells on someone.'],
   ['TCP/IP', '', 'TCP', '#0fa3a6', 'SYN, SYN-ACK, ACK. Manners first.'],
-  ['Firewalls', '', 'FW', '#e0261b', 'Studied in IT training. Default deny.'],
+  ['C', 'c', 'C', '#3b5b92', 'Stacks, signals and a sampling profiler.'],
   ['CVSS', '', 'CVSS', '#7b22c4', 'Scoring how bad the bad news is.']
 ];
 const physical = '12345qwertasdfgzxcvb';
