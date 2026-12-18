@@ -16,12 +16,24 @@ main{width:min(100%,24rem);text-align:center}
 .photo{width:7.5rem;height:7.5rem;border-radius:50%;border:4px solid #f4f4f6}
 h1{font:800 1.7rem/1.25 Syne,sans-serif;margin-top:1rem}
 p{color:#a0a0aa;margin-top:.35rem}
-ul{list-style:none;display:grid;gap:.7rem;margin-top:1.75rem}
-a{display:flex;align-items:center;justify-content:center;gap:.7rem;min-height:3.4rem;border:1px solid #2a2a31;border-radius:999px;background:#131317;color:inherit;text-decoration:none;font-weight:700}
-a.main{background:#f4f4f6;border-color:#f4f4f6;color:#0c0c0f}
-a:hover{border-color:#f4f4f6}
+ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.75rem}
+li:first-child,li:last-child{grid-column:1/-1}
+li:not(:first-child):not(:last-child) a{padding-right:.4rem}
+li:not(:first-child):not(:last-child) .go{display:none}
+li a,a.main{display:flex;align-items:center;gap:.85rem;min-height:3.5rem;padding:0 .55rem 0 .6rem;border:1px solid #2a2a31;border-radius:1rem;background:linear-gradient(180deg,#17171c,#111115);color:inherit;text-decoration:none;font-weight:700;text-align:left;position:relative}
+a .ic{flex:none;display:grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:.7rem;background:#23232b;color:#f4f4f6}
+a .ic img,a .ic svg{width:1.2rem;height:1.2rem}
+a .go{margin-left:auto;width:1.1rem;height:1.1rem;color:#6d6d78;flex:none}
+a.main{background:#f4f4f6;border-color:#f4f4f6;color:#0c0c0f;box-shadow:0 6px 20px rgba(244,244,246,.12)}
+a.main .ic{background:#0c0c0f;color:#f4f4f6}
+a.main .go{color:#0c0c0f}
+a:hover{border-color:#8d8d99}
+a.main:hover{border-color:#f4f4f6}
+a:hover .go{color:#f4f4f6}
+a.main:hover .go{color:#0c0c0f}
+a:active{transform:scale(.985)}
 a:focus-visible{outline:3px solid #f4f4f6;outline-offset:3px}
-a img{width:1.25rem;height:1.25rem}
+@media (prefers-reduced-motion:no-preference){a{transition:border-color .15s,transform .1s}}
 footer{margin-top:2rem}
 footer img{width:2.5rem;height:2.5rem}
 </style>
@@ -32,16 +44,16 @@ footer img{width:2.5rem;height:2.5rem}
   <h1>Tawfik Hegazy</h1>
   <p>Computer Science student in Cairo. Open to internships.</p>
   <ul>
-    <li><a class="main" href="tawfik-hegazy.vcf" download>Save contact</a></li>
-    <li><a href="../">Portfolio</a></li>
-    <li><a href="../Tawfik_Hegazy_CV.pdf">CV</a></li>
-    <li><a href="https://wa.me/201067457412"><img src="https://cdn.simpleicons.org/whatsapp/white" alt="">WhatsApp</a></li>
-    <li><a href="tel:+201067457412">Call +20 10 6745 7412</a></li>
-    <li><a href="https://www.instagram.com/tawfik__hegazy/"><img src="https://cdn.simpleicons.org/instagram/white" alt="">Instagram</a></li>
-    <li><a href="https://www.facebook.com/share/1FwXmLTth8/"><img src="https://cdn.simpleicons.org/facebook/white" alt="">Facebook</a></li>
-    <li><a href="https://www.linkedin.com/in/tawfik-hegazy-23229b283">LinkedIn</a></li>
-    <li><a href="https://github.com/tawfik-hegazy"><img src="https://cdn.simpleicons.org/github/white" alt="">GitHub</a></li>
-    <li><a href="mailto:tawfikhegazy.dev@gmail.com">Email</a></li>
+    <li><a class="main" href="tawfik-hegazy.vcf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></span>Save contact<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="../"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>Portfolio<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="../Tawfik_Hegazy_CV.pdf"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>CV<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="https://wa.me/201067457412"><span class="ic"><img src="https://cdn.simpleicons.org/whatsapp/white" alt=""></span>WhatsApp<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="tel:+201067457412"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>Call<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="https://www.instagram.com/tawfik__hegazy/"><span class="ic"><img src="https://cdn.simpleicons.org/instagram/white" alt=""></span>Instagram<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="https://www.facebook.com/share/1FwXmLTth8/"><span class="ic"><img src="https://cdn.simpleicons.org/facebook/white" alt=""></span>Facebook<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="https://www.linkedin.com/in/tawfik-hegazy-23229b283"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.32-1.96 2.69V21h-4z"/></svg></span>LinkedIn<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="https://github.com/tawfik-hegazy"><span class="ic"><img src="https://cdn.simpleicons.org/github/white" alt=""></span>GitHub<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+    <li><a href="mailto:tawfikhegazy.dev@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg></span>Email<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
   </ul>
   <footer><img src="../assets/logo.svg?v=2" alt=""></footer>
 </main>
