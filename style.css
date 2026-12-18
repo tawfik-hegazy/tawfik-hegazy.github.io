@@ -30,7 +30,7 @@ section { padding-top: 8rem; }
 
 nav { position: fixed; top: .9rem; left: 50%; translate: -50% 0; z-index: 10; width: min(100% - 1.5rem, 68rem); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem 1rem; padding: .6rem 1.2rem; background: #131317ee; border: 1px solid var(--line); border-radius: 1.2rem; }
 nav a { text-decoration: none; font-size: .92rem; color: var(--muted); }
-nav .brand { color: var(--text); font-weight: 700; }
+nav .brand { display: flex; align-items: center; justify-content: center; gap: .55rem; color: var(--text); font-weight: 700; }
 nav div { display: flex; gap: 1.4rem; }
 nav div a { border-bottom: 2px solid transparent; }
 nav div a:hover, nav div a.here { color: var(--text); border-color: var(--text); }
@@ -110,7 +110,7 @@ input, textarea { font: inherit; color: var(--text); background: var(--bg); bord
   .stage { --h: 31.5rem; }
   nav { justify-content: center; }
   nav div { gap: .8rem; }
-  nav .brand { display: none; }
+  nav .brand { width: 100%; text-align: center; }
   section { padding-top: 6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
